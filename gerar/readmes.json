@@ -1,0 +1,354 @@
+{
+  "secoes": {
+    "Contexto": [
+      "contexto.exe",
+      "背景"
+    ],
+    "Funcionalidades": [
+      "funcionalidades.exe",
+      "機能"
+    ],
+    "Destaques técnicos": [
+      "destaques.exe",
+      "技術"
+    ],
+    "Demonstração": [
+      "demonstracao.exe",
+      "デモ"
+    ],
+    "Aprofundamento do Projeto": [
+      "aprofundamento.exe",
+      "詳細"
+    ],
+    "Stack": [
+      "stack.exe",
+      "スタック"
+    ],
+    "Autora": [
+      "autora.exe",
+      "作者"
+    ]
+  },
+  "projetos": [
+    {
+      "pasta": "arcano",
+      "nome": "Arcano",
+      "arquivo": "arcano.exe",
+      "japones": "魔法の勉強",
+      "frase": [
+        "Estudos de lógica, Python e C#,",
+        "com código rodando de verdade no navegador."
+      ],
+      "stack": [
+        "React",
+        "Vite",
+        "C#",
+        "Python",
+        "Supabase"
+      ],
+      "cenario": "cenario-kuromi",
+      "foco": "Mid",
+      "heroi": [
+        "kuromi-varinha",
+        "kuromi-livro",
+        "brilhos"
+      ],
+      "enfeites": [
+        [
+          "kuromi-pocao",
+          "bruxa-vela"
+        ],
+        [
+          "kuromi-livro",
+          "brilhos"
+        ],
+        [
+          "kuromi-cristal",
+          "kuromi-estrela"
+        ],
+        [
+          "bruxa-pocao-galaxia",
+          "bruxa-lua-mini"
+        ],
+        [
+          "kuromi-lua",
+          "kuromi-varinha"
+        ],
+        [
+          "bruxa-livros",
+          "lua"
+        ],
+        [
+          "kuromi",
+          "coracoes"
+        ]
+      ]
+    },
+    {
+      "pasta": "planejador-financeiro",
+      "nome": "Planejador Financeiro",
+      "arquivo": "planejador.exe",
+      "japones": "お金の計画",
+      "frase": [
+        "Finanças pessoais em caixinhas, com o saldo",
+        "projetado mês a mês, inclusive sem internet."
+      ],
+      "stack": [
+        "React",
+        "Vite",
+        "Supabase",
+        "Capacitor",
+        "Cloudflare"
+      ],
+      "cenario": "cenario-kuromi",
+      "foco": "Max",
+      "heroi": [
+        "kuromi-bau",
+        "kuromi-chave",
+        "brilhos"
+      ],
+      "enfeites": [
+        [
+          "coracoes",
+          "laco"
+        ],
+        [
+          "kuromi-estrela",
+          "brilhos"
+        ],
+        [
+          "bruxa-xicara",
+          "cafezinho"
+        ],
+        [
+          "kuromi-lanterna",
+          "lua"
+        ],
+        [
+          "bruxa-livros",
+          "bruxa-vela"
+        ],
+        [
+          "kuromi",
+          "coracoes"
+        ],
+        [
+          "kuromi-bau",
+          "kuromi-chave"
+        ]
+      ]
+    },
+    {
+      "pasta": "planejador-financeiro-vitrine",
+      "nome": "Planejador Financeiro",
+      "arquivo": "vitrine.exe",
+      "japones": "ショーケース",
+      "frase": [
+        "Vitrine do app de finanças em caixinhas:",
+        "telas, demonstração e como funciona."
+      ],
+      "stack": [
+        "React",
+        "Vite",
+        "Supabase",
+        "Cloudflare"
+      ],
+      "cenario": "cenario-kuromi",
+      "foco": "Min",
+      "heroi": [
+        "bruxa-bola-cristal",
+        "kuromi-chave",
+        "brilhos"
+      ],
+      "enfeites": [
+        [
+          "kuromi-estrela",
+          "laco"
+        ],
+        [
+          "kuromi-lanterna",
+          "lua"
+        ],
+        [
+          "coracoes",
+          "bruxa-xicara"
+        ],
+        [
+          "bruxa-livros",
+          "bruxa-vela"
+        ],
+        [
+          "kuromi",
+          "coracoes"
+        ],
+        [
+          "bruxa-bola-cristal",
+          "brilhos"
+        ],
+        [
+          "kuromi-bau",
+          "kuromi-chave"
+        ]
+      ]
+    },
+    {
+      "pasta": "rfid",
+      "nome": "Automação RFID",
+      "arquivo": "robos_rfid.exe",
+      "japones": "ロボット",
+      "frase": [
+        "Robôs em Python que automatizam, por etapas,",
+        "o trabalho de um setor de operações RFID."
+      ],
+      "stack": [
+        "Python",
+        "Selenium",
+        "pandas",
+        "openpyxl"
+      ],
+      "cenario": "cenario-pixel",
+      "foco": "Mid",
+      "heroi": [
+        "codigo",
+        "gato-pixel",
+        "controle"
+      ],
+      "enfeites": [
+        [
+          "lua",
+          "brilhos"
+        ],
+        [
+          "controle",
+          "coracoes"
+        ],
+        [
+          "codigo",
+          "lua"
+        ],
+        [
+          "gato-pixel",
+          "coracoes"
+        ],
+        [
+          "codigo",
+          "gato-pixel"
+        ],
+        [
+          "controle",
+          "brilhos"
+        ],
+        [
+          "gato-pixel",
+          "codigo"
+        ]
+      ]
+    },
+    {
+      "pasta": "vagas-bot",
+      "nome": "Bot de Vagas TI",
+      "arquivo": "vagas_bot.exe",
+      "japones": "求人ボット",
+      "frase": [
+        "Vagas de estágio e início de carreira em TI,",
+        "filtradas, com estrelas e aviso no Telegram."
+      ],
+      "stack": [
+        "Python",
+        "GitHub Actions",
+        "Telegram",
+        "YAML"
+      ],
+      "cenario": "cenario-pixel",
+      "foco": "Max",
+      "heroi": [
+        "kuromi-lanterna",
+        "kuromi-estrela",
+        "brilhos"
+      ],
+      "enfeites": [
+        [
+          "bruxa-chave-lua",
+          "lua"
+        ],
+        [
+          "gato-pixel",
+          "coracoes"
+        ],
+        [
+          "bruxa-fases-lua",
+          "brilhos"
+        ],
+        [
+          "controle",
+          "codigo"
+        ],
+        [
+          "kuromi",
+          "coracoes"
+        ],
+        [
+          "kuromi-lanterna",
+          "kuromi-estrela"
+        ],
+        [
+          "codigo",
+          "brilhos"
+        ]
+      ]
+    },
+    {
+      "pasta": "oraculo-widget",
+      "nome": "Widget do Oráculo",
+      "arquivo": "oraculo.exe",
+      "japones": "神託",
+      "frase": [
+        "Painel na área de notificação do Windows",
+        "que lê o vault do Obsidian e mostra o dia."
+      ],
+      "stack": [
+        "C#",
+        ".NET 10",
+        "WPF",
+        "WebView2"
+      ],
+      "cenario": "cenario-kuromi",
+      "foco": "Min",
+      "heroi": [
+        "bruxa-bola-cristal",
+        "bruxa-fases-lua",
+        "brilhos"
+      ],
+      "enfeites": [
+        [
+          "bruxa-chave-lua",
+          "kuromi-estrela"
+        ],
+        [
+          "bruxa-livros",
+          "bruxa-vela"
+        ],
+        [
+          "kuromi-cristal",
+          "brilhos"
+        ],
+        [
+          "bruxa-coroa-lua",
+          "lua"
+        ],
+        [
+          "kuromi",
+          "coracoes"
+        ],
+        [
+          "bruxa-bola-cristal",
+          "lua"
+        ],
+        [
+          "bruxa-fases-lua",
+          "brilhos"
+        ]
+      ]
+    }
+  ]
+}
