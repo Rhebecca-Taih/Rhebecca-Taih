@@ -3187,6 +3187,726 @@
         "nuvem",
         "trava"
       ]
+    },
+    "vagas-bot-ana": {
+      "nome": "Bot de Vagas",
+      "figuras": [
+        "kuromi-estrela",
+        "piscadinha"
+      ],
+      "frases": [
+        "uma busca por hora, o dia todo",
+        "em casa ou na região",
+        "o aviso chega no Telegram"
+      ],
+      "cartoes": [
+        [
+          "Coleta",
+          [
+            [
+              "camadas",
+              "Portal da Gupy e LinkedIn"
+            ],
+            [
+              "lupa",
+              "Termos de busca configuráveis"
+            ],
+            [
+              "relogio",
+              "Busca de hora em hora"
+            ],
+            [
+              "fila",
+              "Anúncios repetidos unificados"
+            ]
+          ],
+          "radar"
+        ],
+        [
+          "Filtro por perfil",
+          [
+            [
+              "alvo",
+              "Área e escolaridade"
+            ],
+            [
+              "local",
+              "Local e modalidade"
+            ],
+            [
+              "relogio",
+              "Apenas inscrições abertas"
+            ],
+            [
+              "local",
+              "Avisa quando falta transporte"
+            ]
+          ],
+          "lista"
+        ],
+        [
+          "Classificação",
+          [
+            [
+              "estrela",
+              "Nota de 1 a 5 estrelas"
+            ],
+            [
+              "alvo",
+              "Aderência ao perfil"
+            ],
+            [
+              "janela",
+              "Equipamento fornecido"
+            ],
+            [
+              "local",
+              "Cidades prioritárias"
+            ]
+          ],
+          "estrelas"
+        ],
+        [
+          "Avisos no Telegram",
+          [
+            [
+              "grupos",
+              "Home office e presencial à parte"
+            ],
+            [
+              "sino",
+              "Cada vaga avisada uma vez"
+            ],
+            [
+              "nota",
+              "Resumo diário às 18h05"
+            ],
+            [
+              "relogio",
+              "Lembrete de prazo perto do fim"
+            ]
+          ],
+          "sinal"
+        ]
+      ],
+      "stack": [
+        [
+          "Python",
+          "python"
+        ],
+        [
+          "GitHub Actions",
+          "actions"
+        ],
+        [
+          "Telegram API",
+          "telegram"
+        ]
+      ],
+      "caminho": {
+        "paradas": [
+          [
+            "Fontes públicas",
+            null,
+            "camadas"
+          ],
+          [
+            "Bot",
+            "python"
+          ],
+          [
+            "Telegram",
+            "telegram"
+          ]
+        ],
+        "ida": [
+          "vagas abertas",
+          "só as novas"
+        ],
+        "volta": [
+          "a cada hora",
+          null
+        ]
+      },
+      "etapas": [
+        [
+          "De hora em hora",
+          [
+            [
+              "nota",
+              "Restaura o histórico de vagas avisadas"
+            ],
+            [
+              "camadas",
+              "Coleta as vagas abertas em cada fonte"
+            ],
+            [
+              "olho",
+              "Lê o anúncio completo no LinkedIn"
+            ],
+            [
+              "relogio",
+              "Descarta as inscrições encerradas"
+            ]
+          ]
+        ],
+        [
+          "Ao aplicar os critérios",
+          [
+            [
+              "filtro",
+              "Descarta área e empresa fora do perfil"
+            ],
+            [
+              "nuvem",
+              "Descarta remota que exige outra região"
+            ],
+            [
+              "local",
+              "Aceita presencial nas cidades escolhidas"
+            ],
+            [
+              "info",
+              "Avisa se o transporte não é informado"
+            ]
+          ]
+        ],
+        [
+          "Ao encontrar vagas novas",
+          [
+            [
+              "estrela",
+              "Atribui de 1 a 5 estrelas"
+            ],
+            [
+              "fila",
+              "Ordena por estrelas e prazo"
+            ],
+            [
+              "balao",
+              "Envia primeiro as de home office"
+            ],
+            [
+              "nota",
+              "Salva o histórico atualizado"
+            ]
+          ]
+        ],
+        [
+          "Às 18h05",
+          [
+            [
+              "atualizar",
+              "Executa a última busca do dia"
+            ],
+            [
+              "grupos",
+              "Agrupa as vagas do dia por estrelas"
+            ],
+            [
+              "relogio",
+              "Lembra as que encerram em até 3 dias"
+            ],
+            [
+              "balao",
+              "Envia um resumo por modalidade"
+            ]
+          ]
+        ]
+      ],
+      "ferramentas": [
+        [
+          "Conta no GitHub",
+          "github",
+          "execução agendada pelo Actions",
+          "https://github.com"
+        ],
+        [
+          "Bot do Telegram",
+          "telegram",
+          "criado pelo @BotFather",
+          "https://t.me/BotFather"
+        ],
+        [
+          "Python 3.10+",
+          "python",
+          "apenas para a execução local",
+          "https://www.python.org"
+        ],
+        [
+          "Git",
+          "git",
+          "apenas para a execução local",
+          "https://git-scm.com"
+        ]
+      ],
+      "ajustes": [
+        [
+          "Bot do Telegram",
+          [
+            [
+              "TELEGRAM_BOT_TOKEN",
+              "bot que envia as vagas (obrigatório)"
+            ],
+            [
+              "TELEGRAM_CHAT_ID",
+              "conversa que recebe (obrigatório)"
+            ]
+          ]
+        ],
+        [
+          "Local",
+          [
+            [
+              "CIDADE_BASE / UF_BASE",
+              "residência aceita nas vagas remotas"
+            ],
+            [
+              "CIDADES_REGIAO",
+              "cidades das presenciais e híbridas"
+            ],
+            [
+              "CIDADES_PRIORITARIAS",
+              "cidades que somam uma estrela"
+            ]
+          ]
+        ],
+        [
+          "Área e busca",
+          [
+            [
+              "BUSCA_TERMOS",
+              "termos pesquisados nas fontes"
+            ],
+            [
+              "AREA_TERMOS / AREA_TERMOS_TITULO",
+              "termos da área desejada"
+            ],
+            [
+              "AREA_EXCLUIR / AREA_EXCLUIR_TITULO",
+              "termos que descartam a vaga"
+            ]
+          ]
+        ],
+        [
+          "Empresas e públicos",
+          [
+            [
+              "EMPRESAS_PRIORITARIAS",
+              "não dependem do filtro de área"
+            ],
+            [
+              "EMPRESAS_BLOQUEADAS",
+              "nunca exibidas"
+            ],
+            [
+              "GRUPOS_VAGAS_EXCLUSIVAS",
+              "públicos cujas vagas são descartadas"
+            ]
+          ]
+        ],
+        [
+          "Estrelas",
+          [
+            [
+              "ESTRELAS_TERMOS_AREA",
+              "termos de área no título"
+            ],
+            [
+              "ESTRELAS_TERMOS_PERFIL",
+              "habilidades no título"
+            ]
+          ]
+        ],
+        [
+          "Horários de Brasília",
+          [
+            [
+              "7h às 17h, de hora em hora",
+              "busca vagas novas"
+            ],
+            [
+              "18h05",
+              "faz a última busca e envia o resumo"
+            ]
+          ]
+        ]
+      ],
+      "icones": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "atualizar",
+        "balao",
+        "codigo",
+        "engrenagem-4",
+        "filtro",
+        "info-4",
+        "lupa",
+        "nuvem",
+        "olho",
+        "relogio",
+        "trava"
+      ]
+    },
+    "vagas-bot-rayssa": {
+      "nome": "Bot de Vagas",
+      "figuras": [
+        "kuromi-varinha",
+        "carinhosa"
+      ],
+      "frases": [
+        "uma busca por hora, o dia todo",
+        "em casa ou na região",
+        "o aviso chega no Telegram"
+      ],
+      "cartoes": [
+        [
+          "Coleta",
+          [
+            [
+              "camadas",
+              "Portal da Gupy e LinkedIn"
+            ],
+            [
+              "lupa",
+              "Termos de busca configuráveis"
+            ],
+            [
+              "relogio",
+              "Busca de hora em hora"
+            ],
+            [
+              "fila",
+              "Anúncios repetidos unificados"
+            ]
+          ],
+          "radar"
+        ],
+        [
+          "Filtro por perfil",
+          [
+            [
+              "alvo",
+              "Área e escolaridade"
+            ],
+            [
+              "local",
+              "Local e modalidade"
+            ],
+            [
+              "relogio",
+              "Apenas inscrições abertas"
+            ],
+            [
+              "local",
+              "Exige transporte nas presenciais"
+            ]
+          ],
+          "lista"
+        ],
+        [
+          "Classificação",
+          [
+            [
+              "estrela",
+              "Nota de 1 a 5 estrelas"
+            ],
+            [
+              "alvo",
+              "Aderência ao perfil"
+            ],
+            [
+              "janela",
+              "Equipamento fornecido"
+            ],
+            [
+              "fila",
+              "Ordem por nota e prazo"
+            ]
+          ],
+          "estrelas"
+        ],
+        [
+          "Avisos no Telegram",
+          [
+            [
+              "grupos",
+              "Home office e presencial à parte"
+            ],
+            [
+              "sino",
+              "Cada vaga avisada uma vez"
+            ],
+            [
+              "nota",
+              "Resumo diário às 18h05"
+            ],
+            [
+              "relogio",
+              "Lembrete de prazo perto do fim"
+            ]
+          ],
+          "sinal"
+        ]
+      ],
+      "stack": [
+        [
+          "Python",
+          "python"
+        ],
+        [
+          "GitHub Actions",
+          "actions"
+        ],
+        [
+          "Telegram API",
+          "telegram"
+        ]
+      ],
+      "caminho": {
+        "paradas": [
+          [
+            "Fontes públicas",
+            null,
+            "camadas"
+          ],
+          [
+            "Bot",
+            "python"
+          ],
+          [
+            "Telegram",
+            "telegram"
+          ]
+        ],
+        "ida": [
+          "vagas abertas",
+          "só as novas"
+        ],
+        "volta": [
+          "a cada hora",
+          null
+        ]
+      },
+      "etapas": [
+        [
+          "De hora em hora",
+          [
+            [
+              "nota",
+              "Restaura o histórico de vagas avisadas"
+            ],
+            [
+              "camadas",
+              "Coleta as vagas abertas em cada fonte"
+            ],
+            [
+              "olho",
+              "Lê o anúncio completo no LinkedIn"
+            ],
+            [
+              "relogio",
+              "Descarta as inscrições encerradas"
+            ]
+          ]
+        ],
+        [
+          "Ao aplicar os critérios",
+          [
+            [
+              "filtro",
+              "Descarta área e empresa fora do perfil"
+            ],
+            [
+              "nuvem",
+              "Descarta remota que exige outra região"
+            ],
+            [
+              "local",
+              "Aceita presencial nas cidades escolhidas"
+            ],
+            [
+              "certo",
+              "Exige transporte fora do home office"
+            ]
+          ]
+        ],
+        [
+          "Ao encontrar vagas novas",
+          [
+            [
+              "estrela",
+              "Atribui de 1 a 5 estrelas"
+            ],
+            [
+              "fila",
+              "Ordena por estrelas e prazo"
+            ],
+            [
+              "balao",
+              "Envia ao Telegram com a modalidade"
+            ],
+            [
+              "nota",
+              "Salva o histórico atualizado"
+            ]
+          ]
+        ],
+        [
+          "Às 18h05",
+          [
+            [
+              "atualizar",
+              "Executa a última busca do dia"
+            ],
+            [
+              "grupos",
+              "Agrupa as vagas do dia por estrelas"
+            ],
+            [
+              "relogio",
+              "Lembra as que encerram em até 3 dias"
+            ],
+            [
+              "balao",
+              "Envia um resumo por modalidade"
+            ]
+          ]
+        ]
+      ],
+      "ferramentas": [
+        [
+          "Conta no GitHub",
+          "github",
+          "execução agendada pelo Actions",
+          "https://github.com"
+        ],
+        [
+          "Bot do Telegram",
+          "telegram",
+          "criado pelo @BotFather",
+          "https://t.me/BotFather"
+        ],
+        [
+          "Python 3.10+",
+          "python",
+          "apenas para a execução local",
+          "https://www.python.org"
+        ],
+        [
+          "Git",
+          "git",
+          "apenas para a execução local",
+          "https://git-scm.com"
+        ]
+      ],
+      "ajustes": [
+        [
+          "Bot do Telegram",
+          [
+            [
+              "TELEGRAM_BOT_TOKEN",
+              "bot que envia as vagas (obrigatório)"
+            ],
+            [
+              "TELEGRAM_CHAT_ID",
+              "conversa que recebe (obrigatório)"
+            ]
+          ]
+        ],
+        [
+          "Local",
+          [
+            [
+              "CIDADE_BASE / UF_BASE",
+              "residência aceita nas vagas remotas"
+            ],
+            [
+              "CIDADES_REGIAO",
+              "cidades das presenciais e híbridas"
+            ]
+          ]
+        ],
+        [
+          "Área e busca",
+          [
+            [
+              "BUSCA_TERMOS",
+              "termos pesquisados nas fontes"
+            ],
+            [
+              "AREA_TERMOS / AREA_TERMOS_TITULO",
+              "termos da área desejada"
+            ],
+            [
+              "AREA_EXCLUIR / AREA_EXCLUIR_TITULO",
+              "termos que descartam a vaga"
+            ]
+          ]
+        ],
+        [
+          "Empresas e públicos",
+          [
+            [
+              "EMPRESAS_PRIORITARIAS",
+              "não dependem do filtro de área"
+            ],
+            [
+              "EMPRESAS_BLOQUEADAS",
+              "nunca exibidas"
+            ],
+            [
+              "GRUPOS_VAGAS_EXCLUSIVAS",
+              "públicos cujas vagas são descartadas"
+            ]
+          ]
+        ],
+        [
+          "Estrelas",
+          [
+            [
+              "ESTRELAS_TERMOS_AREA",
+              "termos de área no título"
+            ],
+            [
+              "ESTRELAS_TERMOS_PERFIL",
+              "habilidades no título"
+            ]
+          ]
+        ],
+        [
+          "Horários de Brasília",
+          [
+            [
+              "7h às 17h, de hora em hora",
+              "busca vagas novas"
+            ],
+            [
+              "18h05",
+              "faz a última busca e envia o resumo"
+            ]
+          ]
+        ]
+      ],
+      "icones": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "atualizar",
+        "balao",
+        "codigo",
+        "engrenagem-4",
+        "filtro",
+        "info-4",
+        "lupa",
+        "nuvem",
+        "olho",
+        "relogio",
+        "trava"
+      ]
     }
   },
   "tracos": {
