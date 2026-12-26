@@ -2847,6 +2847,346 @@
         ]
       ],
       "saida": "rfid/assets/readme/impressao"
+    },
+    "arcano": {
+      "nome": "Arcano",
+      "figuras": [
+        "kuromi-livro",
+        "retrato"
+      ],
+      "frases": [
+        "da ideia ao código",
+        "python e c# lado a lado",
+        "o erro de hoje volta amanhã"
+      ],
+      "cartoes": [
+        [
+          "Trilha",
+          [
+            [
+              "capelo",
+              "15 fases, do zero ao avançado"
+            ],
+            [
+              "codigo",
+              "Python e C# lado a lado"
+            ],
+            [
+              "base",
+              "Git, SQL, APIs, JS e React"
+            ],
+            [
+              "olho",
+              "Check-up técnico de 8 áreas"
+            ]
+          ],
+          "lista"
+        ],
+        [
+          "Código de verdade",
+          [
+            [
+              "janela",
+              "Execução dentro do navegador"
+            ],
+            [
+              "certo",
+              "Testes a cada exercício"
+            ],
+            [
+              "ideia",
+              "Dicas antes da resposta"
+            ],
+            [
+              "info",
+              "Erro traduzido e explicado"
+            ]
+          ],
+          "meta"
+        ],
+        [
+          "Memória",
+          [
+            [
+              "atualizar",
+              "Revisão espaçada dos erros"
+            ],
+            [
+              "agenda",
+              "Tópicos em 1, 7 e 30 dias"
+            ],
+            [
+              "camadas",
+              "Flashcards de inglês prontos"
+            ],
+            [
+              "baixar",
+              "Importação de baralhos do Anki"
+            ]
+          ],
+          "curva"
+        ],
+        [
+          "Dia a dia",
+          [
+            [
+              "alvo",
+              "Missão e desafio do dia"
+            ],
+            [
+              "relogio",
+              "Pomodoro e notas da sessão"
+            ],
+            [
+              "estrela",
+              "XP, sequência e conquistas"
+            ],
+            [
+              "nuvem",
+              "Progresso em cada aparelho"
+            ]
+          ],
+          "semana"
+        ]
+      ],
+      "stack": [
+        [
+          "React 18",
+          "react"
+        ],
+        [
+          "Vite 5",
+          "vite"
+        ],
+        [
+          "JavaScript",
+          "javascript"
+        ],
+        [
+          "Pyodide",
+          "python"
+        ],
+        [
+          "Roslyn",
+          "csharp"
+        ],
+        [
+          ".NET 10",
+          "dotnet"
+        ],
+        [
+          "Supabase",
+          "supabase"
+        ],
+        [
+          "Cloudflare",
+          "cloudflare"
+        ]
+      ],
+      "caminho": {
+        "paradas": [
+          [
+            "Lição",
+            null,
+            "capelo"
+          ],
+          [
+            "Prática",
+            null,
+            "codigo"
+          ],
+          [
+            "Revisão",
+            null,
+            "atualizar"
+          ]
+        ],
+        "ida": [
+          "ideia e código",
+          "o que errou"
+        ],
+        "volta": [
+          null,
+          "até dominar"
+        ]
+      },
+      "etapas": [
+        [
+          "Ao abrir o aplicativo",
+          [
+            [
+              "pasta",
+              "Carrega o progresso salvo no aparelho"
+            ],
+            [
+              "nuvem",
+              "Com login, combina com o da nuvem"
+            ],
+            [
+              "alvo",
+              "Monta a missão e a próxima lição"
+            ],
+            [
+              "atualizar",
+              "Separa as revisões do dia"
+            ]
+          ]
+        ],
+        [
+          "Ao estudar uma lição",
+          [
+            [
+              "ideia",
+              "Apresenta a ideia com uma analogia"
+            ],
+            [
+              "codigo",
+              "Mostra o código, que roda na página"
+            ],
+            [
+              "info",
+              "Aponta diferenças e erros comuns"
+            ],
+            [
+              "baixar",
+              "Prepara o C# em segundo plano"
+            ]
+          ]
+        ],
+        [
+          "Ao praticar",
+          [
+            [
+              "janela",
+              "Executa Python ou C# no navegador"
+            ],
+            [
+              "certo",
+              "Confere o resultado com testes"
+            ],
+            [
+              "info",
+              "Traduz e explica a mensagem de erro"
+            ],
+            [
+              "capelo",
+              "Conclui a lição com 70% ou mais"
+            ]
+          ]
+        ],
+        [
+          "Ao registrar a resposta",
+          [
+            [
+              "estrela",
+              "Soma XP e espaça a revisão no acerto"
+            ],
+            [
+              "relogio",
+              "Marca o erro para o dia seguinte"
+            ],
+            [
+              "nota",
+              "Salva o progresso no aparelho"
+            ],
+            [
+              "nuvem",
+              "Envia para a nuvem em segundos"
+            ]
+          ]
+        ]
+      ],
+      "ferramentas": [
+        [
+          "Node.js 22 ou mais novo",
+          "node",
+          "dependências, testes e build",
+          "https://nodejs.org"
+        ],
+        [
+          ".NET SDK 10",
+          "dotnet",
+          "publicar o compilador de C#",
+          "https://dotnet.microsoft.com/download"
+        ],
+        [
+          "Python 3.11 ou mais novo",
+          "python",
+          "conferir o conteúdo nos testes",
+          "https://www.python.org"
+        ],
+        [
+          "Microsoft Edge",
+          "microsoftedge",
+          "teste de ponta a ponta",
+          "https://www.microsoft.com/edge"
+        ],
+        [
+          "Projeto no Supabase",
+          "supabase",
+          "opcional: login e sincronização",
+          "https://supabase.com"
+        ],
+        [
+          "Git",
+          "git",
+          "clonar o repositório",
+          "https://git-scm.com"
+        ]
+      ],
+      "ajustes": [
+        [
+          "Supabase",
+          [
+            [
+              "VITE_SUPABASE_URL",
+              "endereço do projeto"
+            ],
+            [
+              "VITE_SUPABASE_CHAVE",
+              "chave pública (publishable) do projeto"
+            ],
+            [
+              "supabase/arcano.sql",
+              "tabela do progresso e regra de acesso"
+            ]
+          ]
+        ],
+        [
+          "Ponte local",
+          [
+            [
+              "npm run ponte",
+              "liga o professor e a nota no computador"
+            ],
+            [
+              "ORACULO_VAULT",
+              "vault do Obsidian que recebe a nota"
+            ],
+            [
+              "ARCANO_PONTE_COMANDO",
+              "comando de IA que responde como professor"
+            ]
+          ]
+        ]
+      ],
+      "icones": [
+        "atualizar",
+        "baixar",
+        "balao-3",
+        "base",
+        "camadas",
+        "certo",
+        "codigo-3",
+        "estrela",
+        "info-4",
+        "janela-3",
+        "link",
+        "lupa",
+        "nota",
+        "nuvem",
+        "trava"
+      ]
     }
   },
   "tracos": {
