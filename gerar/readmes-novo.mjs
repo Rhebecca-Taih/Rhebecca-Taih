@@ -148,5 +148,13 @@ partes('ferramenta', p.ferramentas, ferramenta);
 const ajustes = (p.ajustes ?? []).map(ajuste);
 ajustes.forEach(([h, titulo, corpo], k) => gravar(`ajuste-${slug(titulo)}.svg`, moldura(Math.max(h, ajustes[k ^ 1]?.[0] ?? 0), titulo, corpo)));
 
-console.log(p.cartoes.map(([n, l]) => `  <img src="./assets/readme/cartao-${slug(n)}.svg" width="412" alt="${esc(n)}: ${esc(l.map((x) => x[1]).join('; '))}"/>`).join('\n'));
-console.log(p.stack?.map(([n]) => `  <img src="./assets/readme/stack-${slug(n)}.svg" width="98" alt="${esc(n)}"/>`).join('\n') ?? '');
+const imagem = (nome, titulo, texto, largura = 412) => `<img src="./assets/readme/${nome}-${slug(titulo)}.svg" width="${largura}" alt="${esc(texto)}"/>`;
+const bloco = (linhas) => `<div align="center">\n${linhas.map((x) => `  ${x}`).join('\n')}\n</div>\n`;
+const lista = ([, linhas]) => linhas.map((x) => x[1]).join('; ');
+
+console.log(bloco(p.cartoes.map((c) => imagem('cartao', c[0], `${c[0]}: ${lista(c)}`))));
+if (p.robos) console.log(bloco(p.robos.map(([n]) => imagem('robo', n, n))));
+if (p.etapas) console.log(bloco(p.etapas.map((c, k) => imagem('etapa', c[0], `${k + 1}. ${c[0]}: ${lista(c)}`))));
+if (p.ferramentas) console.log(bloco(p.ferramentas.map(([n, , motivo, url]) => (url ? `<a href="${url}">${imagem('ferramenta', n, `${n}: ${motivo}`)}</a>` : imagem('ferramenta', n, `${n}: ${motivo}`)))));
+if (p.ajustes) console.log(bloco(p.ajustes.map(([titulo, chaves]) => imagem('ajuste', titulo, `${titulo}. ${chaves.map(([chave, ...textos]) => `${chave}: ${textos.join(' ')}`).join('; ')}`))));
+if (p.stack) console.log(bloco(p.stack.map(([n]) => imagem('stack', n, n, 98))));
