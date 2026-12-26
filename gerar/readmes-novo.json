@@ -3195,7 +3195,7 @@
         "piscadinha"
       ],
       "frases": [
-        "uma busca por hora, o dia todo",
+        "vagas novas todos os dias",
         "em casa ou na região",
         "o aviso chega no Telegram"
       ],
@@ -3213,7 +3213,7 @@
             ],
             [
               "relogio",
-              "Busca de hora em hora"
+              "Buscas ao longo do dia"
             ],
             [
               "fila",
@@ -3279,7 +3279,7 @@
             ],
             [
               "nota",
-              "Resumo diário às 18h05"
+              "Resumo no fim do dia"
             ],
             [
               "relogio",
@@ -3324,13 +3324,13 @@
           "só as novas"
         ],
         "volta": [
-          "a cada hora",
+          "todos os dias",
           null
         ]
       },
       "etapas": [
         [
-          "De hora em hora",
+          "A cada disparo",
           [
             [
               "nota",
@@ -3393,7 +3393,7 @@
           ]
         ],
         [
-          "Às 18h05",
+          "Depois das 18h05",
           [
             [
               "atualizar",
@@ -3522,11 +3522,11 @@
           "Horários de Brasília",
           [
             [
-              "7h às 17h, de hora em hora",
-              "busca vagas novas"
+              "7h às 18h",
+              "busca vagas novas a cada disparo"
             ],
             [
-              "18h05",
+              "a partir das 18h05",
               "faz a última busca e envia o resumo"
             ]
           ]
@@ -3558,7 +3558,7 @@
         "carinhosa"
       ],
       "frases": [
-        "uma busca por hora, o dia todo",
+        "vagas novas todos os dias",
         "em casa ou na região",
         "o aviso chega no Telegram"
       ],
@@ -3576,7 +3576,7 @@
             ],
             [
               "relogio",
-              "Busca de hora em hora"
+              "Buscas ao longo do dia"
             ],
             [
               "fila",
@@ -3642,7 +3642,7 @@
             ],
             [
               "nota",
-              "Resumo diário às 18h05"
+              "Resumo no fim do dia"
             ],
             [
               "relogio",
@@ -3687,13 +3687,13 @@
           "só as novas"
         ],
         "volta": [
-          "a cada hora",
+          "todos os dias",
           null
         ]
       },
       "etapas": [
         [
-          "De hora em hora",
+          "A cada disparo",
           [
             [
               "nota",
@@ -3756,7 +3756,7 @@
           ]
         ],
         [
-          "Às 18h05",
+          "Depois das 18h05",
           [
             [
               "atualizar",
@@ -3881,11 +3881,11 @@
           "Horários de Brasília",
           [
             [
-              "7h às 17h, de hora em hora",
-              "busca vagas novas"
+              "7h às 18h",
+              "busca vagas novas a cada disparo"
             ],
             [
-              "18h05",
+              "a partir das 18h05",
               "faz a última busca e envia o resumo"
             ]
           ]
